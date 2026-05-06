@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Large recordings (excluded — available on request)
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# IDE
+.vscode/
+.idea/
+*.swp
